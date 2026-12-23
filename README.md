@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/theogandolphe/hermes-expert-guide/actions/workflows/ci.yml/badge.svg)](https://github.com/theogandolphe/hermes-expert-guide/actions/workflows/ci.yml)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
-[![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-blue.svg)](LICENSE-CONTENT.md)
+[![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-blue.svg)](content/LICENSE.md)
 
 **Deep, sourced, adaptive courses in the agents worth learning properly.**
 
@@ -36,7 +36,7 @@ Next.js (static export), React, TypeScript, Tailwind CSS and MDX. CI runs type c
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TB
   research["<b>research/</b><br/>sourced corpus"] -. "every claim traces back" .-> content["<b>content/</b><br/>MDX lessons, glossary,<br/>cheatsheets, simulations"]
   content --> collections["Content Collections<br/>validates every file<br/>against a schema"]
   collections --> cards["Social cards"]
@@ -79,7 +79,7 @@ pnpm verify
 
 ## Licence
 
-Code is [MIT](LICENSE). Written content is [CC BY 4.0](LICENSE-CONTENT.md) — take it, teach with it, credit it.
+Code is [MIT](LICENSE). Written content is [CC BY 4.0](content/LICENSE.md) — take it, teach with it, credit it.
 
 ## Author
 
