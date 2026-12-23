@@ -33,6 +33,25 @@ The [official documentation](https://hermes-agent.nousresearch.com/docs) is refe
 
 Next.js (static export), React, TypeScript, Tailwind CSS and MDX. CI runs type checks, unit tests, internal link checks, end-to-end and accessibility tests, JavaScript budgets and Lighthouse on every push.
 
+## Architecture
+
+```mermaid
+flowchart LR
+  research["<b>research/</b><br/>sourced corpus"] -. "every claim traces back" .-> content["<b>content/</b><br/>MDX lessons, glossary,<br/>cheatsheets, simulations"]
+  content --> collections["Content Collections<br/>validates every file<br/>against a schema"]
+  collections --> cards["Social cards"]
+  collections --> palette["Command palette index"]
+  collections --> next["Next.js<br/>static export"]
+  cards --> next
+  palette --> next
+  next --> site[("Static site<br/>no server")]
+  site --> search["Pagefind<br/>search index"]
+  site --> gates["CI gates<br/>links, end-to-end, accessibility,<br/>JavaScript budgets, Lighthouse"]
+  site --> reader["Reader's browser<br/>track and progress stay here"]
+```
+
+The site is fully static: there is no server and no account. Content is checked at build time, so a lesson with missing or invalid metadata fails the build instead of reaching a reader. [`decisions.md`](decisions.md) records why it is built this way.
+
 ## Repo map
 
 | Path | What's in it |
