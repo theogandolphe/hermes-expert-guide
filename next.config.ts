@@ -21,20 +21,9 @@ const nextConfig: NextConfig = {
   //
   // Next 16 no longer runs ESLint during `next build`; linting is its own step.
 
-  experimental: {
-    /**
-     * View Transitions, as the progressive enhancement the plan specified.
-     *
-     * Moving between two lessons is moving between two views of one document, and
-     * a hard swap makes it two unrelated pages. Where the browser supports it, the
-     * shared chrome persists across the navigation and the title carries over.
-     *
-     * Safe to have on: browsers without the API navigate exactly as before, and
-     * `prefers-reduced-motion` collapses the transition to an instant swap through
-     * the rule in globals.css. Nothing depends on it having run.
-     */
-    viewTransition: true,
-  },
+  // View Transitions need no flag since Next 16.3: the App Router runs them where the
+  // browser supports the API, and navigates exactly as before where it does not.
+  // `prefers-reduced-motion` collapses them to an instant swap in globals.css.
 }
 
 export default nextConfig
