@@ -215,10 +215,6 @@ export default function AboutPage() {
           <a href={site.author.github} className="underline decoration-[var(--color-rule)]">
             GitHub
           </a>
-          {' · '}
-          <a href={site.author.linkedin} className="underline decoration-[var(--color-rule)]">
-            LinkedIn
-          </a>
           .
         </p>
         <p>

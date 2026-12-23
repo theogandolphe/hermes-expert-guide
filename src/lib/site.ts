@@ -17,7 +17,6 @@ export const site = {
   author: {
     name: 'Théo Gandolphe',
     github: 'https://github.com/theogandolphe',
-    linkedin: 'https://www.linkedin.com/in/theogandolphe/',
     website: 'https://theogandolphe.com/en/',
   },
   upstream: {

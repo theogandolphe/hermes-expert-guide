@@ -83,6 +83,6 @@ Code is [MIT](LICENSE). Written content is [CC BY 4.0](content/LICENSE.md) — t
 
 ## Author
 
-Built by Théo Gandolphe — [GitHub](https://github.com/theogandolphe) · [LinkedIn](https://www.linkedin.com/in/theogandolphe/) · [theogandolphe.com](https://theogandolphe.com/en/).
+Built by Théo Gandolphe — [GitHub](https://github.com/theogandolphe) · [theogandolphe.com](https://theogandolphe.com/en/).
 
 The [about page](https://hermes-expert-guide.vercel.app/about/) documents how it was made, including the multi-agent process behind it.

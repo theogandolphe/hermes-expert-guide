@@ -11,7 +11,6 @@ export function SiteFooter() {
 
   const links = [
     { label: 'GitHub', href: author.github },
-    { label: 'LinkedIn', href: author.linkedin },
     { label: 'Website', href: author.website },
   ].filter((link) => link.href.length > 0)
 

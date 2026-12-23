@@ -59,7 +59,7 @@ Reading happens in sessions of ten to thirty minutes, often interrupted. Progres
 ## Brand Commitments
 
 - The site is unofficial and unaffiliated with Nous Research; this is stated on every page, not buried in a footer once. "Hermes Agent" is used nominatively only.
-- Full author attribution: name, GitHub (`github.com/theogandolphe`), LinkedIn, and personal site, plus a colophon documenting the build process including its use of multiple AI agents.
+- Full author attribution: name, GitHub (`github.com/theogandolphe`), and personal site, plus a colophon documenting the build process including its use of multiple AI agents.
 - English only.
 - The visual identity must never evoke Hermès, the luxury house. Any classical reference is drawn as geometry and inscription, not as luxury signalling.
 - Code MIT; written content CC BY 4.0.
