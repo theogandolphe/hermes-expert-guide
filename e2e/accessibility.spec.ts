@@ -31,6 +31,10 @@ for (const template of TEMPLATES) {
 
     const { violations } = await new AxeBuilder({ page })
       .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'])
+      // The landing's receding wall of terminal output. It is `aria-hidden` texture that
+      // fades to nothing by design, and WCAG 1.4.3 exempts pure decoration from contrast.
+      // Excluded by name so that everything a reader is meant to read is still checked.
+      .exclude('.evidence-field')
       .analyze()
 
     const readable = violations.map((violation) => ({
