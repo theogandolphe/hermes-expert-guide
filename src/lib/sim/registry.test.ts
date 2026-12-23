@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
@@ -18,7 +19,7 @@ import { buildTimeline, markerTime } from './timeline'
  * failure the rule exists to prevent.
  */
 
-const CONTENT = new URL('../../../content', import.meta.url).pathname
+const CONTENT = fileURLToPath(new URL('../../../content', import.meta.url))
 const GUIDES = join(CONTENT, 'guides', 'hermes')
 
 /** Every lesson body, with the path that produced it. */
