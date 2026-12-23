@@ -1,5 +1,9 @@
 # Protocol
 
+[![CI](https://github.com/theogandolphe/hermes-expert-guide/actions/workflows/ci.yml/badge.svg)](https://github.com/theogandolphe/hermes-expert-guide/actions/workflows/ci.yml)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![Content: CC BY 4.0](https://img.shields.io/badge/content-CC%20BY%204.0-blue.svg)](LICENSE-CONTENT.md)
+
 **Deep, sourced, adaptive courses in the agents worth learning properly.**
 
 **[hermes-expert-guide.vercel.app](https://hermes-expert-guide.vercel.app)**
@@ -8,7 +12,9 @@ First course: **The Hermes Guide** — [Hermes Agent](https://github.com/NousRes
 
 > **Unofficial community project.** Not affiliated with, endorsed by, or connected to Nous Research. "Hermes Agent" is their work; this is an independent guide to using it.
 
-**Status:** in active development. The curriculum is being written; the design world is specified in `design.md` and partially built. This README will carry a recorded walkthrough and an architecture diagram before launch.
+**Status:** complete and live. 10 modules, 51 lessons, three tracks, verified against Hermes Agent v0.19.0 in July 2026.
+
+[![The landing page: "It has two capped files and an index."](docs/images/landing.png)](https://hermes-expert-guide.vercel.app)
 
 ---
 
@@ -20,6 +26,12 @@ The [official documentation](https://hermes-agent.nousresearch.com/docs) is refe
 - **Simulated sessions.** Scrubable replays of real Hermes sessions, so you can watch the agent write a skill for itself, recall something from three weeks ago, or fan work out to subagents — before you've installed anything.
 - **Systems made visible.** The memory system, the skill lifecycle, and multi-agent delegation as animated technical plates rather than prose.
 - **Sourced, and willing to correct the record.** Every claim traces to a citation in `research/`. Some of them contradict what's widely repeated: Hermes's memory is two capped markdown files plus a full-text session index, not the "three-layer memory system" you'll read elsewhere, and multi-agent orchestration arrived with the Kanban board in v0.13.0, not in v0.6.0.
+
+![A lesson page, with its place in the course drawn as a map of prerequisites](docs/images/lesson.png)
+
+## Built with
+
+Next.js (static export), React, TypeScript, Tailwind CSS and MDX. CI runs type checks, unit tests, internal link checks, end-to-end and accessibility tests, JavaScript budgets and Lighthouse on every push.
 
 ## Repo map
 
@@ -48,10 +60,10 @@ pnpm verify
 
 ## Licence
 
-Code is MIT. Written content is CC BY 4.0 — take it, teach with it, credit it.
+Code is [MIT](LICENSE). Written content is [CC BY 4.0](LICENSE-CONTENT.md) — take it, teach with it, credit it.
 
 ## Author
 
-Built by Théo Gandolphe — [GitHub](https://github.com/Lyspo) · [LinkedIn](https://www.linkedin.com/in/theogandolphe/) · [theogandolphe.com](https://theogandolphe.com/en/).
+Built by Théo Gandolphe — [GitHub](https://github.com/theogandolphe) · [LinkedIn](https://www.linkedin.com/in/theogandolphe/) · [theogandolphe.com](https://theogandolphe.com/en/).
 
 The [about page](https://hermes-expert-guide.vercel.app/about/) documents how it was made, including the multi-agent process behind it.
