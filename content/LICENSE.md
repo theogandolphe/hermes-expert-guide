@@ -6,4 +6,4 @@ The written content of this repository (everything under `content/` and `researc
 You may share and adapt it, including commercially, as long as you credit Théo Gandolphe, link to the
 licence, and say if you changed anything.
 
-The code is licensed separately, under the MIT licence in [`LICENSE`](LICENSE).
+The code is licensed separately, under the MIT licence in [`LICENSE`](../LICENSE).
