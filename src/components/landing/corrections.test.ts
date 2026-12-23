@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
@@ -20,7 +21,7 @@ import { RELEASES } from '@/lib/mastery'
  * a fenced block's own indentation is not part of the line.
  */
 
-const ROOT = new URL('../../../', import.meta.url).pathname
+const ROOT = fileURLToPath(new URL('../../../', import.meta.url))
 
 function corpus(): string {
   const research = join(ROOT, 'research')

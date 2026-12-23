@@ -16,7 +16,7 @@ export const site = {
     'Unofficial community project. Not affiliated with, endorsed by, or connected to Nous Research.',
   author: {
     name: 'Théo Gandolphe',
-    github: 'https://github.com/Lyspo',
+    github: 'https://github.com/theogandolphe',
     linkedin: 'https://www.linkedin.com/in/theogandolphe/',
     website: 'https://theogandolphe.com/en/',
   },

@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url'
 import { describe, expect, it } from 'vitest'
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
@@ -18,7 +19,7 @@ import { EVIDENCE_LINES } from './evidence-field'
  * lessons run on.
  */
 
-const ROOT = new URL('../../../', import.meta.url).pathname
+const ROOT = fileURLToPath(new URL('../../../', import.meta.url))
 
 /** Every research document plus the console's cited string table, concatenated. */
 function corpus(): string {
